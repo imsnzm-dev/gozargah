@@ -1,0 +1,6 @@
+{
+  "name": "Gozargah — IP & AI Service Availability",
+  "description": "Instant requester IP inspection and availability check for Google AI Studio, Gemini, Google Cloud, and ChatGPT without login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
